@@ -5,6 +5,10 @@
 ```text
 .github/
 ├── README.md              # 本文件：说明仓库用途
+├── JOIN_US.md             # 招贤纳士：开放方向、加入流程与 FAQ
+├── .github/
+│   └── ISSUE_TEMPLATE/
+│       └── join-us.yml    # 加入申请表单
 └── profile/
     ├── README.md          # 组织主页，渲染在 https://github.com/CampusRelay
     └── assets/
@@ -15,6 +19,16 @@
 ## 修改组织主页
 
 编辑 `profile/README.md`，推送到 `main` 后刷新组织页面即可看到更新。GitHub 会读取默认分支上的 `profile/README.md` 作为组织主页。
+
+## 招贤纳士
+
+招募页是 `JOIN_US.md`，组织主页顶部的 `JOIN US` 徽章与「招贤纳士」区块都指向它。申请入口使用
+`.github/ISSUE_TEMPLATE/join-us.yml` 表单，提交后会自动带上 `join-us` 标签：
+
+- 申请表单：<https://github.com/CampusRelay/.github/issues/new?template=join-us.yml>
+- 标签列表：<https://github.com/CampusRelay/.github/labels>
+
+修改招募方向、时间要求或报酬说明时，请同时更新 `JOIN_US.md` 与 `profile/README.md` 中的摘要，避免两处说法不一致。
 
 ## 品牌资源
 

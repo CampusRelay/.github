@@ -16,6 +16,7 @@
   <img src="https://img.shields.io/badge/PostgreSQL-16-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL 16" />
   <img src="https://img.shields.io/badge/Vue-3-4FC08D?style=flat-square&amp;logo=vuedotjs&amp;logoColor=white" alt="Vue 3" />
   <img src="https://img.shields.io/badge/License-GPL--3.0-4B5563?style=flat-square" alt="GPL-3.0" />
+  <a href="https://github.com/CampusRelay/.github/blob/main/JOIN_US.md"><img src="https://img.shields.io/badge/JOIN_US-CampusRelay-2ea44f?style=flat-square" alt="Join CampusRelay" /></a>
 </p>
 
 ---
@@ -33,6 +34,18 @@ CampusRelay 是一套面向学校的校园协作平台。它以 **学校 → 班
 | [**CampusRelayServer**](https://github.com/CampusRelay/CampusRelayServer) | 后端 API：认证、学校与班级、设备、消息投递 | Python 3.14 · FastAPI · SQLAlchemy · PostgreSQL 16 | ✅ 生产运行 |
 | [**CampusRelayWeb**](https://github.com/CampusRelay/CampusRelayWeb) | Web 管理端：总览、学校 / 班级 / 设备 / 消息管理 | Vue 3 · TypeScript · Vite | 🧪 界面原型 |
 | [**CampusRelayClient**](https://github.com/CampusRelay/CampusRelayClient) | 教室客户端：设备接入、消息展示与回执 | 待定 | 📝 规划中 |
+
+## 招贤纳士
+
+我们正在寻找愿意一起把校园通知做好的伙伴——后端、前端、教室客户端、设计、测试、文档、运维都在招。项目目前由一名维护者发起，你会是比较早期的贡献者。
+
+- 每周能稳定投入几个小时，愿意持续一段时间；
+- 愿意沟通、接受代码评审；
+- 不要求名校、大厂或开源经历。
+
+[**查看开放方向与加入方式 →**](https://github.com/CampusRelay/.github/blob/main/JOIN_US.md)　·　[**直接提交申请**](https://github.com/CampusRelay/.github/issues/new?template=join-us.yml)
+
+> 这是一个开源志愿项目，目前没有薪酬；我们更看重持续投入和彼此合拍。
 
 ## 架构
 
@@ -83,6 +96,7 @@ flowchart LR
 | 启动 Web 管理端 | [CampusRelayWeb · 快速开始](https://github.com/CampusRelay/CampusRelayWeb#快速开始) |
 | 查看接口文档 | 本地启动后访问 `/docs`（Swagger UI） |
 | 了解部署方式 | [CampusRelayServer · 生产部署架构](https://github.com/CampusRelay/CampusRelayServer#生产部署架构) |
+| 想加入我们 | [招贤纳士 · 开放方向与申请方式](https://github.com/CampusRelay/.github/blob/main/JOIN_US.md) |
 
 ## 开发约定
 

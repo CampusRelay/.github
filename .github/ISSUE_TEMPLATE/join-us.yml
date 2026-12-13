@@ -1,0 +1,77 @@
+name: 申请加入 CampusRelay
+description: 填写你的方向、背景与可投入时间，我们会尽快回复
+title: "[加入申请] "
+labels: ["join-us"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢你愿意了解 CampusRelay。提交前请先阅读[招贤纳士](https://github.com/CampusRelay/.github/blob/main/JOIN_US.md)。
+
+        这个 Issue 是公开的，请**不要填写手机号、身份证号、住址等敏感信息**。我们会在 Issue 里回复并约定后续沟通方式。
+
+  - type: dropdown
+    id: direction
+    attributes:
+      label: 想参与的方向
+      description: 选择最接近的一项；不确定也没关系，可以在下面说明。
+      options:
+        - 后端开发
+        - 前端开发
+        - 教室客户端
+        - UI / UX 设计
+        - 测试与文档
+        - DevOps / 部署
+        - 其他
+    validations:
+      required: true
+
+  - type: textarea
+    id: background
+    attributes:
+      label: 自我介绍
+      description: 你的背景、做过的项目、擅长的事情。不需要简历式长文，几句话说清楚就好。
+      placeholder: 例如：大三计算机专业，用 FastAPI 做过课程项目，最近在学 Vue。
+    validations:
+      required: true
+
+  - type: input
+    id: links
+    attributes:
+      label: GitHub 或作品链接（可选）
+      description: 仓库、博客、设计稿都可以。
+      placeholder: https://github.com/your-name
+    validations:
+      required: false
+
+  - type: dropdown
+    id: availability
+    attributes:
+      label: 每周可投入时间
+      description: 只是大致估计，后续可以调整。
+      options:
+        - 2–3 小时
+        - 3–5 小时
+        - 5 小时以上
+        - 暂时不确定
+    validations:
+      required: true
+
+  - type: textarea
+    id: start_with
+    attributes:
+      label: 想从什么开始（可选）
+      description: 有没有特别想做的功能、想学的技术，或者想先认领的小任务？
+      placeholder: 例如：想先参与管理端的班级页面，把它接到真实 API。
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我理解这是开源志愿项目，目前没有薪酬。
+          required: true
+        - label: 我同意申请内容以公开 Issue 的形式展示，且没有填写敏感个人信息。
+          required: true
