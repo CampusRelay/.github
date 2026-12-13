@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">CampusRelay</title>
+  <desc id="bannerDesc">CampusRelay — campus collaboration platform</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A1120" />
+      <stop offset="0.55" stop-color="#0F1B35" />
+      <stop offset="1" stop-color="#14295C" />
+    </linearGradient>
+
+    <linearGradient id="accent" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5B8CFF" />
+      <stop offset="1" stop-color="#8B5CF6" />
+    </linearGradient>
+
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(1040 180) rotate(90) scale(300)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4F7DFF" stop-opacity="0.28" />
+      <stop offset="1" stop-color="#4F7DFF" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" />
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="360" fill="url(#bg)" />
+  <rect width="1280" height="360" fill="url(#grid)" />
+  <rect width="1280" height="360" fill="url(#glow)" />
+
+  <g fill="none" stroke="#7C9BFF" stroke-opacity="0.10">
+    <circle cx="1040" cy="180" r="152" />
+    <circle cx="1040" cy="180" r="108" stroke-dasharray="3 10" stroke-opacity="0.16" />
+    <circle cx="1040" cy="180" r="64" />
+  </g>
+
+  <g stroke="#6D8DFF" stroke-opacity="0.38" stroke-width="1.6">
+    <path d="M1035 180 930 108" />
+    <path d="M1035 180 1155 96" />
+    <path d="M1035 180 950 262" />
+    <path d="M1035 180 1170 252" />
+    <path d="M1155 96 1212 168" stroke-opacity="0.22" />
+    <path d="M1170 252 1212 168" stroke-opacity="0.22" />
+  </g>
+
+  <g>
+    <circle cx="930" cy="108" r="22" fill="#5B8CFF" fill-opacity="0.14" />
+    <circle cx="930" cy="108" r="11" fill="none" stroke="#5B8CFF" stroke-opacity="0.55" />
+    <circle cx="930" cy="108" r="5" fill="#FFFFFF" />
+
+    <circle cx="1155" cy="96" r="26" fill="#8B5CF6" fill-opacity="0.14" />
+    <circle cx="1155" cy="96" r="12" fill="none" stroke="#8B5CF6" stroke-opacity="0.6" />
+    <circle cx="1155" cy="96" r="5" fill="#FFFFFF" />
+
+    <circle cx="950" cy="262" r="24" fill="#22D3EE" fill-opacity="0.12" />
+    <circle cx="950" cy="262" r="11" fill="none" stroke="#22D3EE" stroke-opacity="0.55" />
+    <circle cx="950" cy="262" r="5" fill="#FFFFFF" />
+
+    <circle cx="1170" cy="252" r="20" fill="#5B8CFF" fill-opacity="0.14" />
+    <circle cx="1170" cy="252" r="10" fill="none" stroke="#5B8CFF" stroke-opacity="0.5" />
+    <circle cx="1170" cy="252" r="4.5" fill="#FFFFFF" />
+
+    <circle cx="1212" cy="168" r="15" fill="#8B5CF6" fill-opacity="0.16" />
+    <circle cx="1212" cy="168" r="7" fill="#C4B5FD" />
+
+    <circle cx="1035" cy="180" r="34" fill="#5B8CFF" fill-opacity="0.10" />
+    <circle cx="1035" cy="180" r="19" fill="none" stroke="#8FA9FF" stroke-opacity="0.7" />
+    <circle cx="1035" cy="180" r="9" fill="#FFFFFF" />
+  </g>
+
+  <g transform="translate(96 122)">
+    <rect width="64" height="64" rx="16" fill="url(#accent)" />
+    <circle cx="18" cy="32" r="3.6" fill="#FFFFFF" />
+    <circle cx="44" cy="19" r="3.6" fill="#FFFFFF" />
+    <circle cx="44" cy="45" r="3.6" fill="#FFFFFF" />
+    <path d="M21 30 41 21M21 34 41 43" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity="0.95" />
+  </g>
+
+  <text x="184" y="168" fill="#FFFFFF" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1.2">CampusRelay</text>
+  <text x="187" y="200" fill="#8FA6CF" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="3.6">CAMPUS COLLABORATION PLATFORM</text>
+  <text x="96" y="250" fill="#6F86AE" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" letter-spacing="2.2">FASTAPI   ·   POSTGRESQL   ·   VUE 3   ·   WEBSOCKET</text>
+</svg>
