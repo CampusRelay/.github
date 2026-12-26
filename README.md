@@ -1,6 +1,6 @@
 # CampusRelay · 组织配置
 
-本仓库存放 [CampusRelay](https://github.com/CampusRelay) 组织的公开配置。
+本仓库存放 [CampusRelay](https://github.com/CampusRelay) 组织的公开配置与组织主页（<https://github.com/CampusRelay>）。
 
 ```text
 .github/
@@ -22,8 +22,7 @@
 
 ## 招贤纳士
 
-招募页是 `JOIN_US.md`，组织主页顶部的 `JOIN US` 徽章与「招贤纳士」区块都指向它。申请入口使用
-`.github/ISSUE_TEMPLATE/join-us.yml` 表单，提交后会自动带上 `join-us` 标签：
+招募页是 `JOIN_US.md`，组织主页顶部的 `JOIN US` 徽章与「招贤纳士」区块都指向它。申请入口使用 `.github/ISSUE_TEMPLATE/join-us.yml` 表单，提交后会自动带上 `join-us` 标签：
 
 - 申请表单：<https://github.com/CampusRelay/.github/issues/new?template=join-us.yml>
 - 标签列表：<https://github.com/CampusRelay/.github/labels>
@@ -33,11 +32,18 @@
 ## 品牌资源
 
 - 横幅：`profile/assets/banner.svg`，宽高比 32:9，适用于 GitHub 主页顶部。
-- 头像：`profile/assets/avatar.png`（512×512）。GitHub 不支持通过 API 修改组织头像，需要在
-  **Organization settings → Profile → Avatar** 手动上传。
+- 头像：`profile/assets/avatar.png`（512×512）。GitHub 不支持通过 API 修改组织头像，需要在 **Organization settings → Profile → Avatar** 手动上传。
+
+## 组织入口
+
+- 管理端：<https://cr.orlyn.top>
+- 客户端下载：<https://download.orlyn.top>
+- 文档中心：<https://docs.orlyn.top>
+- 更新日志：<https://cr.orlyn.top/changelog>
 
 ## 相关仓库
 
-- [CampusRelayServer](https://github.com/CampusRelay/CampusRelayServer) — 后端 API
-- [CampusRelayWeb](https://github.com/CampusRelay/CampusRelayWeb) — Web 管理端
-- [CampusRelayClient](https://github.com/CampusRelay/CampusRelayClient) — 教室客户端（规划中）
+- [CampusRelayServer](https://github.com/CampusRelay/CampusRelayServer) — 后端 API（v1.2.2）
+- [CampusRelayWeb](https://github.com/CampusRelay/CampusRelayWeb) — 网页管理端（v1.2.2）
+- [CampusRelayClient](https://github.com/CampusRelay/CampusRelayClient) — Windows 教室客户端（v1.2.3）
+- [CampusRelayDocs](https://github.com/CampusRelay/CampusRelayDocs) — 文档中心
